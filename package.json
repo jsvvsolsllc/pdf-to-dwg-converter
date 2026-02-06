@@ -1,0 +1,13 @@
+{
+  "name": "pdf-to-dwg-converter",
+  "version": "1.0.0",
+  "description": "Free PDF to DWG conversion tools. Convert and process PDF documents in your browser.",
+  "homepage": "https://pdf-to-dwg-converter.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsvvsolsllc/pdf-to-dwg-converter"
+  },
+  "keywords": ["pdf-to-dwg","pdf-converter","dwg-converter","cad-converter","free-pdf-tools"],
+  "author": "JSVV SOLS LLC",
+  "license": "MIT"
+}
